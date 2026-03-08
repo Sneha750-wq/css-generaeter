@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Generater</title>
+    <link rel="stylesheet" href="border.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>Css Generater</h1>
+            </div>
+            <nav id="navbar">
+                <ul>
+                    <li><a href="index.html" id="">Box shadow</a></li>
+                    <li><a href="text.html" id="">Text shadow</a></li>
+                    <li><a href="border.html" id="">Border</a></li>
+                    <li><a href="" id="">Border radius</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+     <h1 class="heading">Border</h1>
+    <section>
+        <div class="box1">
+            <div>
+                <label for="Right">Width: </label>
+                <input type="range" min="0" max="100" id="Right" value="5" class="range">
+            </div>
+            <div>
+                <label for="Left">Style:</label>
+                <select name="left" id="style"  class="range">
+                    <option value="solid">solid</option>
+                    <option value="dotted">dotted</option>
+                    <option value="dashed">dashed</option>
+                    <option value="double">double</option>
+                    <option value="groove">groove</option>
+                    <option value="ridge">ridge</option>
+                    <option value="inset">inset</option>
+                    <option value="outset">outset</option>
+                </select>
+            </div>
+            <div>
+                <label for="Blur">color: </label>
+                <input type="color" class="range" id="Color">
+            </div>
+            </div>
+        <div class="box2">
+            <div class="box3" id="box3"></div>
+        </div>
+    </section>
+     <div id="box4">
+
+    </div>
+    <button id="code">copy</button>
+
+    <script src="border.js"></script>
+</body>
+
+</html>
